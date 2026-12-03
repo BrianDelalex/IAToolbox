@@ -42,3 +42,4 @@ This folder contains the decisions about the IAToolbox repository. Each decision
 | D21 | [Release](D21-release.md) | Active |
 | D22 | [Branch protection](D22-branch-protection.md) | Active |
 | D23 | [Agent identity in commits](D23-agent-identity-in-commits.md) | Active |
+| D24 | [The person who does the issue opens the pull request](D24-issue-owner-opens-pull-request.md) | Active |
