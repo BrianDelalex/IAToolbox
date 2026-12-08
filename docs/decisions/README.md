@@ -36,7 +36,7 @@ This folder contains the decisions about the IAToolbox repository. Each decision
 | D15 | [Branch roles](D15-branch-roles.md) | Active |
 | D16 | [Work branches](D16-work-branches.md) | Active |
 | D17 | [Conventional Commits are mandatory](D17-conventional-commits-are-mandatory.md) | Active |
-| D18 | [Pull request to `develop`](D18-pull-request-to-develop.md) | Active |
+| D18 | [Pull request to the base branch](D18-pull-request-to-base-branch.md) | Active |
 | D19 | [QA review with the `qa-approuvee` label](D19-qa-review-with-qa-approuvee-label.md) | Active |
 | D20 | [Merge by the orchestrator](D20-merge-by-the-orchestrator.md) | Active |
 | D21 | [Release](D21-release.md) | Active |
