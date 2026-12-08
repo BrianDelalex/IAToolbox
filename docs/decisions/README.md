@@ -38,7 +38,7 @@ This folder contains the decisions about the IAToolbox repository. Each decision
 | D17 | [Conventional Commits are mandatory](D17-conventional-commits-are-mandatory.md) | Active |
 | D18 | [Pull request to `develop`](D18-pull-request-to-develop.md) | Active |
 | D19 | [QA review with the `qa-approuvee` label](D19-qa-review-with-qa-approuvee-label.md) | Active |
-| D20 | [Merge into `develop` by the orchestrator](D20-merge-into-develop-by-orchestrator.md) | Active |
+| D20 | [Merge by the orchestrator](D20-merge-by-the-orchestrator.md) | Active |
 | D21 | [Release](D21-release.md) | Active |
 | D22 | [Branch protection](D22-branch-protection.md) | Active |
 | D23 | [Agent identity in commits](D23-agent-identity-in-commits.md) | Active |
